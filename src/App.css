@@ -48,7 +48,7 @@ body {
 
 .btn-secondary {
   background-color: #e5e7eb;
-  color: #333;
+  color: #333; 
 }
 
 .btn-secondary:hover:not(:disabled) {
